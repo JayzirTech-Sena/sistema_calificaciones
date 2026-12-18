@@ -3,9 +3,9 @@
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-blue.svg)](https://www.python.org/)
 [![Architecture: Clean](https://img.shields.io/badge/Architecture-Clean%20Architecture-green.svg)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
-[![Repository](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/JayzirTech/Sena/tree/main/sistema_calificaciones)
+[![Repository](https://img.shields.io/badge/GitHub-Repository-black.svg)](https://github.com/JayzirTech-Sena/sistema_calificaciones)
 
-Repositorio oficial: [https://github.com/JayzirTech/Sena/tree/main/sistema_calificaciones](https://github.com/JayzirTech/Sena/tree/main/sistema_calificaciones)
+Repositorio oficial: [https://github.com/JayzirTech-Sena/sistema_calificaciones](https://github.com/JayzirTech-Sena/sistema_calificaciones)
 
 ---
 
